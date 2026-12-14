@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Console tableau</title>
+</head>
+<body>
+
+
+    <!--136-140 dynamic data with Jinja-->>
+
+    <h2>persons</h2>
+
+    <pre>{{persons | tojson(indent=4)}}</pre>
+
+    <h2>Nombre de lignes</h2>
+    <pre>{{persons | tojson(indent=4)}}</pre>
+
+ 
+    <h2>Total points</h2>
+    <pre>{{persons | tojson(indent=4)}}</pre>
+
+    <br>
+    <a href="{{url_for('index')}}">Retour</a>
+    
+</body>
+</html>

@@ -1,0 +1,145 @@
+
+#table_container {
+    width: 80%;
+    margin: 30px auto;
+    font-family: Calibri, Arial, sans-serif;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+    background: white;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-family: Calibri, Arial, sans-serif;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #007bbd;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    font-size: 14px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.col_number {
+    width: 80px;
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+}
+
+th.col_text {
+    text-align: center;
+}
+
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f0f0f0;
+    padding: 0 12px;
+    font-size: 14px;
+    color: #444;
+}
+
+#container_summary p {
+    margin: 8px 0;
+}
+
+#container_btn {
+    text-align: right;
+    padding: 10px 12px;
+    border-top: 1px solid #ddd;
+}
+
+.btn-add,
+.btn-del,
+.btn-consol {
+    display: inline-block;
+    border: none;
+    color: white;
+    font-family: Calibri, Arial, sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 8px 12px;
+    margin: 8px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-add {
+    background-color: #00b300;
+}
+
+.btn-del {
+    background-color: #ff0000;
+}
+
+.btn-consol {
+    background-color: #bf8f00;
+}
+
+.btn-add:hover,
+.btn-del:hover,
+.btn-consol:hover {
+    opacity: 0.85;
+}
+
+form {
+    width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+    background: white;
+    font-family: Calibri, Arial, sans-serif;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+form input {
+    width: 95%;
+    padding: 6px;
+    margin: 8px 0;
+    border: 1px solid #777;
+    box-sizing: border-box;
+}
+
+button.btn,
+a.btn {
+    display: inline-block;
+    background-color: #007bbd;
+    color: white;
+    border: 1px solid #007bbd;
+    padding: 8px 12px;
+    margin: 8px;
+    font-family: Calibri, Arial, sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button.btn:hover,
+a.btn:hover {
+    background-color: #005f91;
+    border-color: #005f91;
+}
